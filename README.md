@@ -1,18 +1,17 @@
-# Sistema de Cadastro de Clientes
+# Meu Primeiro Gerenciador de Clientes
+Criei este projeto para praticar a integração entre Python e Banco de Dados enquanto estudava sobre interfaces gráficas.
 
-Este é um projeto desenvolvido em *Python* para gerenciamento de clientes, utilizando uma interface gráfica (GUI).
-
-## 🚀 Funcionalidades
+## Funcionalidades
 * Cadastro de novos clientes (Nome, Email, CPF).
 * Visualização da lista de clientes cadastrados.
 * Busca e atualização de dados.
 * Exclusão de registros.
 
-## 🛠️ Tecnologias Utilizadas
+## Tecnologias Utilizadas
 * *Python*: Linguagem principal.
 * *Tkinter*: Para a interface gráfica.
 * *SQLite*: Para o armazenamento dos dados (banco de dados).
 * *PyInstaller*: Para geração do executável (.exe).
 
-## 👩‍💻 Desenvolvido por
+## Desenvolvido por
 Ana Paula
